@@ -38,13 +38,13 @@
 | 正文与说明 | DM Sans · Regular | Noto Sans SC · Regular（封面说明为 Medium） |
 | 块标题、重点 | DM Sans · Bold | Noto Sans SC · Bold |
 
-以下是 Figma 图层核对后的**设计字号 / 行距**，单位为 px，均以 **1080 px 宽画布**为基准。它们不是浏览器中缩略图的显示字号。
+以下是 Figma 图层核对后的**设计字号 / 行距**，单位为 px，均以 **1080 px 宽画布**为基准。斜杠前是字号，后是行距，例如 95 / 114 表示字号 95 px、行距 114 px。它们不是浏览器中缩略图的显示字号。
 
 | 用途 | 英文 | 中文 |
 | --- | --- | --- |
-| 封面主标题 | DM Serif Text Regular · **95 / 114** | Noto Serif SC Bold · **80 / 120%（96）** |
+| 封面主标题 | DM Serif Text Regular · **95 / 114** | Noto Serif SC Bold · **80 / 96** |
 | 封面说明文字 | DM Sans Regular · **39 / 54** | Noto Sans SC Medium · **45 / 61** |
-| 普通内页标题 | DM Serif Text Regular · **75 / Auto** | Noto Serif SC Bold · **68 / 120%（81.6）** |
+| 普通内页标题 | DM Serif Text Regular · **75 / Auto** | Noto Serif SC Bold · **68 / 81.6** |
 | 内页分组标题、重点 | DM Sans Bold · **40 / Auto** | Noto Sans SC Bold · **40 / Auto** |
 | 普通内页正文 | DM Sans Regular · **37 / 51** | Noto Sans SC Regular · **37 / 51** |
 | 来源、补充说明 | DM Sans Regular · **24 / Auto** | Noto Sans SC Regular · **24 / Auto** |
@@ -53,7 +53,7 @@
 
 原 guide 的紧凑要点内页另有一套既存层级：英文标题 **79 / 100**，引导说明 **34 / 49**，要点小标题 **36 / Auto · Bold**，要点正文 **29 / 39 · Regular**，来源 **26 / 38 · Regular**。这套小字号仅沿用在相应的紧凑内页，不替代普通内页的 37 px 正文，也不因内容变长而临时切换。可选的封面翻页提示沿用原稿：英文 DM Sans Bold Italic **32 / Auto**；中文 Noto Sans SC Bold **40 / Auto**。
 
-Auto 表示沿用 Figma 原图层的自动行高，不统一改写为 1.2 倍。中文保持自然换行，不挤字。相同画布宽度沿用上述基准；换画幅时先调整分段、图片位置和留白。整体输出到其他分辨率时，画布与文字一起等比缩放。内容放不下就拆页，不单独缩小正文。
+中文标题在 Figma 中使用 120% 行距，即字号的 1.2 倍：80 px 对应 96 px，68 px 对应 81.6 px。上表已统一换算为 px。Auto 表示由字体本身的度量决定自动行距，沿用原稿设置；不是自动改变字号，也不等于统一的 120%。中文保持自然换行，不挤字。相同画布宽度沿用上述基准；换画幅时先调整分段、图片位置和留白。整体输出到其他分辨率时，画布与文字一起等比缩放。内容放不下就拆页，不单独缩小正文。
 
 ## 排版参考
 
@@ -69,15 +69,16 @@ Auto 表示沿用 Figma 原图层的自动行高，不统一改写为 1.2 倍。
 
 ![已确认的配色实样](https://raw.githubusercontent.com/Claudia-ty/sanarouter-social-guide/main/assets/color-reference.svg)
 
-以下两张均为 **Figma 实际 Frame 的完整导出**，保留原图层字号、字体、位置和图片处理，没有重新排版。网页会把整张图等比缩小以适应屏幕；点击图片可查看原始尺寸，不要把网页显示尺寸当成设计字号。
+以下为 Figma 实际 Frame 的等比缩略参考，保留原图层字号、字体、位置和图片处理。点击可查看原始尺寸；缩小的是整张预览图，设计字号没有变化。
 
-**英文封面 · 1080 × 1350**：由原版 02 直接复制的默认封面；主标题 95 px，说明文字 39 px。图片只作为布局占位，发帖时按主题替换。
+<table>
+<tr>
+<td valign="top" width="50%"><strong>英文封面 · 1080 × 1350</strong><br>标题 95 px；说明 39 px。<br><br><a href="https://raw.githubusercontent.com/Claudia-ty/sanarouter-social-guide/main/assets/figma-cover-native.svg"><img src="https://raw.githubusercontent.com/Claudia-ty/sanarouter-social-guide/main/assets/figma-cover-native.svg" alt="Figma 原生导出：英文封面，标题95px、说明39px" width="280"></a></td>
+<td valign="top" width="50%"><strong>中文内页 · 1080 × 1440</strong><br>标题 68 px；分组标题 40 px；正文 37 px。<br><br><a href="https://raw.githubusercontent.com/Claudia-ty/sanarouter-social-guide/main/assets/figma-inner-cn-native.svg"><img src="https://raw.githubusercontent.com/Claudia-ty/sanarouter-social-guide/main/assets/figma-inner-cn-native.svg" alt="Figma 原生导出：中文内页，标题68px、正文37px" width="280"></a></td>
+</tr>
+</table>
 
-![Figma 原生导出：英文封面，1080×1350，标题95px、说明39px](https://raw.githubusercontent.com/Claudia-ty/sanarouter-social-guide/main/assets/figma-cover-native.svg)
-
-**中文内页 · 1080 × 1440**：现有中文通用内页；标题 68 px，分组标题 40 px，正文 37 px。占位文案、分组数量和页码按实际内容替换，不固定帖子结构。
-
-![Figma 原生导出：中文内页，1080×1440，标题68px、正文37px](https://raw.githubusercontent.com/Claudia-ty/sanarouter-social-guide/main/assets/figma-inner-cn-native.svg)
+封面由原版 02 直接复制；内页沿用现有中文通用内页。文案、图片和分组数量按实际内容替换，图片只作为布局占位，不固定帖子结构。
 
 ## 用图与跨平台
 
