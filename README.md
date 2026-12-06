@@ -74,7 +74,7 @@
 <table>
 <tr>
 <td valign="top" width="50%"><strong>英文封面 · 1080 × 1350</strong><br>标题 95 px；说明 39 px。<br><br><a href="https://raw.githubusercontent.com/Claudia-ty/sanarouter-social-guide/main/assets/figma-cover-native.svg"><img src="https://raw.githubusercontent.com/Claudia-ty/sanarouter-social-guide/main/assets/figma-cover-native.svg" alt="Figma 原生导出：英文封面，标题95px、说明39px" width="280"></a></td>
-<td valign="top" width="50%"><strong>中文内页 · 1080 × 1440</strong><br>标题 68 px；分组标题 40 px；正文 37 px。<br><br><a href="https://raw.githubusercontent.com/Claudia-ty/sanarouter-social-guide/main/assets/figma-inner-cn-native.svg"><img src="https://raw.githubusercontent.com/Claudia-ty/sanarouter-social-guide/main/assets/figma-inner-cn-native.svg" alt="Figma 原生导出：中文内页，标题68px、正文37px" width="280"></a></td>
+<td valign="top" width="50%"><strong>中文内页 · 1080 × 1440</strong><br>标题 68 px；正文 37 px。<br><br><a href="https://raw.githubusercontent.com/Claudia-ty/sanarouter-social-guide/main/assets/figma-inner-cn-native.svg"><img src="https://raw.githubusercontent.com/Claudia-ty/sanarouter-social-guide/main/assets/figma-inner-cn-native.svg" alt="Figma 原生导出：中文内页，标题68px、正文37px" width="280"></a></td>
 </tr>
 </table>
 
